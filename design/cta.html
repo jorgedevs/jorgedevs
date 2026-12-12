@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <link rel="stylesheet" href="theme.css">
 <style>
-  .frame { padding: 48px 56px; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+  /* Transparent band above the card = the gap between README sections (SECTION_GAP in render.mjs). */
+  .frame { top: 64px; padding: 48px 56px; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
   .frame::before {
     content: ""; position: absolute; left: -200px; bottom: -260px; width: 640px; height: 640px;
     background: radial-gradient(closest-side, rgba(0, 116, 217, 0.25), rgba(0, 116, 217, 0));

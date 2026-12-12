@@ -10,6 +10,12 @@ const here = dirname(fileURLToPath(import.meta.url));
 const out = resolve(here, "..", "assets");
 const edge = process.env.EDGE ?? "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 
+// Space above every section, in px at the 1200px design width. The section heading images and the
+// contact card carry it as a transparent band, so all sections are spaced the same on GitHub.
+// Keep in step with the top padding in section.html and cta.html.
+const SECTION_GAP = 64;
+const headingHeight = (p) => SECTION_GAP + 20 + 8 + 52 + (p.s ? 8 + 28 : 0) + 6;
+
 const sections = {
   "work":    { k: "Portfolio", t: "Things I've designed and built", s: "Cross-platform apps, connected devices and developer samples, all built with .NET." },
   "apps":    { k: "Coming soon", t: "Launching on Google Play", s: "" },
@@ -30,11 +36,11 @@ const jobs = [
   ["header", "hero.html", 1200, 620],
   ["stack", "stack.html", 1200, 600],
   ["apps-coming-soon", "apps.html", 1200, 310],
-  ["contact", "cta.html", 1200, 290],
+  ["contact", "cta.html", 1200, SECTION_GAP + 290],
   ...["jambox", "mystop", "netframes", "pond", "meadow", "yoshipi"]
     .map((id) => [`project-${id}`, `project.html?id=${id}`, 600, 560]),
   ...Object.entries(sections).flatMap(([name, p]) => ["dark", "light"].map((mode) =>
-    [`section-${name}-${mode}`, `section.html?${new URLSearchParams({ ...p, mode })}`, 1200, p.s ? 140 : 100])),
+    [`section-${name}-${mode}`, `section.html?${new URLSearchParams({ ...p, mode })}`, 1200, headingHeight(p)])),
   ...Object.entries(buttons).map(([name, [label, kind, w]]) =>
     [`link-${name}`, `button.html?${new URLSearchParams({ label, kind })}`, w, 52]),
 ];

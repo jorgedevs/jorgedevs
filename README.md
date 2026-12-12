@@ -1,13 +1,15 @@
-<a href="https://jorgedevs.com/">
-  <img src="assets/header.png" width="100%" alt="jorgedevs. Hi, I'm Jorge Ramirez. Developer by trade. Designer at heart. I build .NET apps for mobile, desktop and IoT: pixel-perfect XAML layouts, clean MVVM architecture and thoughtful UX. 10+ years building with .NET, 200+ Meadow hardware samples, 6 apps coming soon to Google Play.">
-</a>
+<p>
+  <a href="https://jorgedevs.com/">
+    <img src="assets/header.png" width="100%" alt="jorgedevs. Hi, I'm Jorge Ramirez. Developer by trade. Designer at heart. I build .NET apps for mobile, desktop and IoT: pixel-perfect XAML layouts, clean MVVM architecture and thoughtful UX. 10+ years building with .NET, 200+ Meadow hardware samples, 6 apps coming soon to Google Play.">
+  </a>
+</p>
 
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.png">
-  <img src="assets/section-work-light.png" width="100%" alt="Portfolio: Things I've designed and built. Cross-platform apps, connected devices and developer samples, all built with .NET.">
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.png">
+    <img src="assets/section-work-light.png" width="100%" alt="Portfolio: Things I've designed and built. Cross-platform apps, connected devices and developer samples, all built with .NET.">
+  </picture>
+</p>
 
 <p>
   <a href="https://github.com/adrianstevens/JamBox"><img src="assets/project-jambox.png" width="49%" alt="JamBox, desktop app built with Avalonia: a smart music player for your self-hosted Jellyfin server, on Windows, macOS and Linux."></a>
@@ -22,29 +24,33 @@
   <a href="https://github.com/jorgedevs/Yoshipi.Samples"><img src="assets/project-yoshipi.png" width="49%" alt="YoshiPi Samples: interactive .NET samples for the Yoshimaker YoshiPi Raspberry Pi board."></a>
 </p>
 
-<br>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-apps-dark.png">
+    <img src="assets/section-apps-light.png" width="100%" alt="Coming soon: Launching on Google Play">
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-apps-dark.png">
-  <img src="assets/section-apps-light.png" width="100%" alt="Coming soon: Launching on Google Play">
-</picture>
+<p>
+  <img src="assets/apps-coming-soon.png" width="100%" alt="Designed and built end to end: HomeLife, an Android family sick log, and the Hourcast, Circles, Capsule and SkyTurn Wear OS watch faces. All coming soon.">
+</p>
 
-<img src="assets/apps-coming-soon.png" width="100%" alt="Designed and built end to end: HomeLife, an Android family sick log, and the Hourcast, Circles, Capsule and SkyTurn Wear OS watch faces. All coming soon.">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.png">
+    <img src="assets/section-stack-light.png" width="100%" alt="Skill set: What I build with">
+  </picture>
+</p>
 
-<br><br>
+<p>
+  <img src="assets/stack.png" width="100%" alt="Languages: C#, XAML, TypeScript, JavaScript, HTML, CSS. UI frameworks: .NET MAUI, Avalonia, WPF, Blazor, Xamarin, UWP, React. Backend and data: .NET, ASP.NET Core, SQLite, SQL Server, PostgreSQL. IoT: Meadow, Raspberry Pi, Bluetooth LE, Azure IoT. Tools and DevOps: Visual Studio, VS Code, Rider, Git, GitHub Actions, Jenkins, Azure. Design: Figma, Affinity Photo, MVVM, design systems. Can talk about: developer relations, .NET IoT, AI, music and gaming.">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.png">
-  <img src="assets/section-stack-light.png" width="100%" alt="Skill set: What I build with">
-</picture>
-
-<img src="assets/stack.png" width="100%" alt="Languages: C#, XAML, TypeScript, JavaScript, HTML, CSS. UI frameworks: .NET MAUI, Avalonia, WPF, Blazor, Xamarin, UWP, React. Backend and data: .NET, ASP.NET Core, SQLite, SQL Server, PostgreSQL. IoT: Meadow, Raspberry Pi, Bluetooth LE, Azure IoT. Tools and DevOps: Visual Studio, VS Code, Rider, Git, GitHub Actions, Jenkins, Azure. Design: Figma, Affinity Photo, MVVM, design systems. Can talk about: developer relations, .NET IoT, AI, music and gaming.">
-
-<br><br>
-
-<a href="https://jorgedevs.com/#contact">
-  <img src="assets/contact.png" width="100%" alt="Let's build something great. New project, a question about .NET or IoT, or just to say hi. My inbox is open.">
-</a>
+<p>
+  <a href="https://jorgedevs.com/#contact">
+    <img src="assets/contact.png" width="100%" alt="Let's build something great. New project, a question about .NET or IoT, or just to say hi. My inbox is open.">
+  </a>
+</p>
 
 <p>
   <a href="https://jorgedevs.com/"><img src="assets/link-website.png" height="40" alt="Visit jorgedevs.com"></a>
@@ -57,3 +63,4 @@
 </p>
 
 <!-- Images are generated from the HTML templates in /design. Run `node design/render.mjs` to rebuild them. -->
+
