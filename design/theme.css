@@ -1,0 +1,66 @@
+/* Design tokens copied from jorgedevs.com (assets/css/style.css) so README images match the site. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=block");
+
+:root {
+  --bg: #0b1226;
+  --surface: #151d30;
+  --surface-2: #111a33;
+  --line: #222d48;
+  --line-soft: #1c2642;
+  --text: #ebf1ff;
+  --muted: #a9b4d6;
+  --accent: #58a6ff;
+  --brand: #0074d9;
+  --radius: 16px;
+  --radius-lg: 20px;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; }
+
+/* Every image is a self-contained navy card, so it reads well on GitHub's light and dark themes. */
+.frame {
+  position: absolute; inset: 0;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.eyebrow { font: 500 22px/1.4 var(--font-head); color: var(--accent); }
+.kicker { font-size: 15px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); }
+.muted { color: var(--muted); }
+.hl { color: var(--accent); }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.badge {
+  display: inline-flex; align-items: center;
+  font-size: 15px; font-weight: 600; line-height: 1; white-space: nowrap;
+  color: var(--accent); background: rgba(88, 166, 255, 0.12);
+  border: 1px solid rgba(88, 166, 255, 0.35); border-radius: 999px; padding: 7px 12px;
+}
+
+.chip {
+  display: inline-flex; align-items: center;
+  font-size: 16px; font-weight: 500; line-height: 1; white-space: nowrap;
+  color: var(--text); background: var(--surface-2);
+  border: 1px solid var(--line); border-radius: 10px; padding: 9px 13px;
+}
+
+.brand { display: flex; align-items: center; gap: 14px; font: 700 26px/1 var(--font-head); }
+.brand img { width: 44px; height: 44px; }
+.brand .br { color: var(--accent); }

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="theme.css">
+<style>
+  /* Section heading, transparent background: ?k=KICKER&t=Title&s=Subtitle */
+  body { padding: 8px 2px 0; }
+  h2 { margin-top: 8px; font-size: 44px; line-height: 1.1; letter-spacing: -1.5px; }
+  .sub { margin-top: 10px; font-size: 19px; color: var(--muted); }
+  /* GitHub light mode shows a white page: keep the heading legible on both. */
+  body.light h2 { color: #0b1226; }
+  body.light .sub { color: #4a5577; }
+  body.light .kicker { color: #0074d9; }
+</style>
+</head>
+<body>
+  <p class="kicker" id="k"></p>
+  <h2 id="t"></h2>
+  <p class="sub" id="s"></p>
+<script>
+  const q = new URLSearchParams(location.search);
+  for (const id of ["k", "t", "s"]) document.getElementById(id).textContent = q.get(id) || "";
+  if (q.get("mode") === "light") document.body.classList.add("light");
+</script>
+</body>
+</html>

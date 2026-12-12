@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="theme.css">
+<style>
+  .frame { padding: 36px 44px; display: flex; flex-direction: column; gap: 22px; }
+  .row { display: grid; grid-template-columns: 190px 1fr; align-items: center; gap: 24px; }
+  .row + .row { padding-top: 22px; border-top: 1px solid var(--line-soft); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip.em { border-color: rgba(88, 166, 255, 0.35); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="row"><p class="kicker">Languages</p><div class="chips">
+    <span class="chip em">C#</span><span class="chip em">XAML</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
+  <div class="row"><p class="kicker">UI frameworks</p><div class="chips">
+    <span class="chip em">.NET MAUI</span><span class="chip em">Avalonia</span><span class="chip">WPF</span><span class="chip">Blazor</span><span class="chip">Xamarin</span><span class="chip">UWP</span><span class="chip">React</span></div></div>
+  <div class="row"><p class="kicker">Backend &amp; data</p><div class="chips">
+    <span class="chip">.NET</span><span class="chip">ASP.NET Core</span><span class="chip">SQLite</span><span class="chip">SQL Server</span><span class="chip">PostgreSQL</span></div></div>
+  <div class="row"><p class="kicker">IoT</p><div class="chips">
+    <span class="chip em">Meadow</span><span class="chip">Raspberry Pi</span><span class="chip">Bluetooth LE</span><span class="chip">Azure IoT</span></div></div>
+  <div class="row"><p class="kicker">Tools &amp; DevOps</p><div class="chips">
+    <span class="chip">Visual Studio</span><span class="chip">VS Code</span><span class="chip">Rider</span><span class="chip">Git</span><span class="chip">GitHub Actions</span><span class="chip">Jenkins</span><span class="chip">Azure</span></div></div>
+  <div class="row"><p class="kicker">Design</p><div class="chips">
+    <span class="chip em">Figma</span><span class="chip">Affinity Photo</span><span class="chip">MVVM</span><span class="chip">Design systems</span></div></div>
+  <div class="row"><p class="kicker">Can talk about</p><div class="chips">
+    <span class="chip">Developer relations</span><span class="chip">.NET IoT</span><span class="chip">AI</span><span class="chip">Music</span><span class="chip">Gaming</span></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+// Renders the README images from the HTML templates in this folder, using headless Microsoft Edge.
+// Usage: node design/render.mjs [name-filter]
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve, dirname } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const here = dirname(fileURLToPath(import.meta.url));
+const out = resolve(here, "..", "assets");
+const edge = process.env.EDGE ?? "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
+
+const sections = {
+  "work":    { k: "Portfolio", t: "Things I've designed and built", s: "Cross-platform apps, connected devices and developer samples, all built with .NET." },
+  "apps":    { k: "Coming soon", t: "Launching on Google Play", s: "" },
+  "stack":   { k: "Skill set", t: "What I build with", s: "" },
+};
+
+const buttons = {
+  "website":   ["Visit jorgedevs.com", "primary", 200],
+  "email":     ["Email me", "ghost", 120],
+  "linkedin":  ["LinkedIn", "ghost", 120],
+  "youtube":   ["YouTube", "ghost", 120],
+  "instagram": ["Instagram", "ghost", 120],
+  "hackster":  ["Hackster", "ghost", 120],
+  "unsplash":  ["Unsplash", "ghost", 120],
+};
+
+const jobs = [
+  ["header", "hero.html", 1200, 620],
+  ["stack", "stack.html", 1200, 600],
+  ["apps-coming-soon", "apps.html", 1200, 310],
+  ["contact", "cta.html", 1200, 290],
+  ...["jambox", "mystop", "netframes", "pond", "meadow", "yoshipi"]
+    .map((id) => [`project-${id}`, `project.html?id=${id}`, 600, 560]),
+  ...Object.entries(sections).flatMap(([name, p]) => ["dark", "light"].map((mode) =>
+    [`section-${name}-${mode}`, `section.html?${new URLSearchParams({ ...p, mode })}`, 1200, p.s ? 140 : 100])),
+  ...Object.entries(buttons).map(([name, [label, kind, w]]) =>
+    [`link-${name}`, `button.html?${new URLSearchParams({ label, kind })}`, w, 52]),
+];
+
+const filter = process.argv[2];
+for (const [name, page, w, h] of jobs) {
+  if (filter && !name.includes(filter)) continue;
+  const profile = mkdtempSync(join(tmpdir(), "edge-render-"));
+  const [file, query] = page.split("?");
+  const url = pathToFileURL(join(here, file)).href + (query ? `?${query}` : "");
+  execFileSync(edge, [
+    "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run",
+    `--user-data-dir=${profile}`,
+    "--force-device-scale-factor=2",
+    "--default-background-color=00000000",
+    "--virtual-time-budget=6000",
+    `--window-size=${w},${h}`,
+    `--screenshot=${join(out, name + ".png")}`,
+    url,
+  ], { stdio: "ignore" });
+  rmSync(profile, { recursive: true, force: true });
+  console.log(`rendered ${name}.png (${w}x${h} @2x)`);
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="theme.css">
+<style>
+  .frame { padding: 48px 56px; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+  .frame::before {
+    content: ""; position: absolute; left: -200px; bottom: -260px; width: 640px; height: 640px;
+    background: radial-gradient(closest-side, rgba(0, 116, 217, 0.25), rgba(0, 116, 217, 0));
+  }
+  h2 { position: relative; font-size: 64px; line-height: 1; letter-spacing: -2px; }
+  p { position: relative; font-size: 20px; color: var(--muted); max-width: 760px; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <h2>Let's build <span class="hl">something great.</span></h2>
+  <p>New project, a question about .NET or IoT, or just to say hi. My inbox is open.</p>
+</div>
+</body>
+</html>
