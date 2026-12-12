@@ -46,7 +46,7 @@
   </a>
 </p>
 
-<p>
+<p align="right">
   <a href="https://jorgedevs.com/"><img src="assets/link-website.png" height="40" alt="Visit jorgedevs.com"></a>
   <a href="mailto:ramirez.jorgea@outlook.com"><img src="assets/link-email.png" height="40" alt="Email me"></a>
   <a href="https://linkedin.com/in/jorgedevs"><img src="assets/link-linkedin.png" height="40" alt="LinkedIn"></a>
