@@ -5,9 +5,9 @@
 <link rel="stylesheet" href="theme.css">
 <style>
   /* Section heading, transparent background: ?k=KICKER&t=Title&s=Subtitle */
-  /* The top padding is the gap between README sections (SECTION_GAP in render.mjs); line heights are
+  /* The top padding is the gap between README sections (?gap=, from SECTION_GAP in render.mjs); line heights are
      fixed so render.mjs can size the image exactly and the gap below the heading is the same everywhere. */
-  body { padding: 64px 2px 0; }
+  body { padding: var(--gap, 16px) 2px 0; }
   .kicker { line-height: 20px; }
   h2 { margin-top: 8px; font-size: 44px; line-height: 52px; letter-spacing: -1.5px; }
   .sub { margin-top: 8px; font-size: 19px; line-height: 28px; color: var(--muted); }
@@ -23,6 +23,8 @@
   <h2 id="t"></h2>
   <p class="sub" id="s"></p>
 <script>
+  const gap = new URLSearchParams(location.search).get("gap");
+  if (gap) document.documentElement.style.setProperty("--gap", gap + "px");
   const q = new URLSearchParams(location.search);
   for (const id of ["k", "t", "s"]) document.getElementById(id).textContent = q.get(id) || "";
   if (q.get("mode") === "light") document.body.classList.add("light");
