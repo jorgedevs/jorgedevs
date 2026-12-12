@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="theme.css">
+<style>
+  .frame { padding: 44px 56px 48px; display: flex; flex-direction: column; }
+  .frame::before {
+    content: ""; position: absolute; right: -180px; top: -220px; width: 620px; height: 620px;
+    background: radial-gradient(closest-side, rgba(0, 116, 217, 0.28), rgba(0, 116, 217, 0));
+  }
+  .top { display: flex; justify-content: space-between; align-items: center; position: relative; }
+  .loc { font-size: 16px; font-weight: 500; color: var(--muted); }
+  .eyebrow { margin-top: 52px; }
+  h1 { margin-top: 14px; font-size: 76px; line-height: 1; letter-spacing: -2.5px; }
+  .lead { margin-top: 24px; font-size: 21px; line-height: 1.55; color: var(--muted); max-width: 900px; }
+  .stats { margin-top: auto; padding-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .stats .card { padding: 20px 24px; }
+  .num { font: 700 34px/1.1 var(--font-head); }
+  .lbl { margin-top: 6px; font-size: 16px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="top">
+    <div class="brand"><img src="src/jorgedevs-logo.svg" alt=""><span><span class="br">&lt;</span>jorgedevs <span class="br">/&gt;</span></span></div>
+    <div class="loc">Software Developer &amp; UI/UX · jorgedevs.com</div>
+  </div>
+  <p class="eyebrow">Hi, I'm Jorge Ramirez</p>
+  <h1>Developer by trade.<br><span class="hl">Designer at heart.</span></h1>
+  <p class="lead">I build .NET apps for mobile, desktop and IoT, and I sweat the details that make them a pleasure to use: pixel-perfect XAML layouts, clean MVVM architecture and thoughtful UX.</p>
+  <div class="stats">
+    <div class="card"><p class="num">10+ years</p><p class="lbl">building with .NET</p></div>
+    <div class="card"><p class="num">200+</p><p class="lbl">Meadow hardware samples</p></div>
+    <div class="card"><p class="num">6 apps</p><p class="lbl">coming soon to Google Play</p></div>
+  </div>
+</div>
+</body>
+</html>

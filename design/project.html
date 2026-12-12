@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="theme.css">
+<style>
+  /* Project card, one per project: ?id=jambox */
+  .frame { background: var(--surface); padding: 14px; display: flex; flex-direction: column; }
+  .media { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; }
+  .body { padding: 20px 10px 6px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  h3 { font-size: 30px; line-height: 1.15; letter-spacing: -0.5px; }
+  .desc { font-size: 17px; line-height: 1.5; color: var(--muted); }
+  .link { margin-top: 6px; font-weight: 600; font-size: 16px; color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <img class="media" id="img" alt="">
+  <div class="body">
+    <p class="kicker" id="k"></p>
+    <h3 id="t"></h3>
+    <p class="desc" id="d"></p>
+    <p class="link" id="l"></p>
+  </div>
+</div>
+<script>
+  const projects = {
+    jambox: ["jorgedevs-jambox.webp", "Desktop · Avalonia", "JamBox",
+      "A smart music player for your self-hosted Jellyfin server, on Windows, macOS and Linux.", "View on GitHub →"],
+    mystop: ["jorgedevs-mystop.webp", "Mobile · .NET MAUI", "MyStop",
+      "Real-time arrivals at any Vancouver bus stop, with reminders and notifications for your favourite routes.", "View on GitHub →"],
+    netframes: ["jorgedevs-netframes.webp", "Platform · ASP.NET Core · Blazor · Meadow", "NetFrames",
+      "Connected picture frames that fetch images from a local server, with an admin portal, all built in .NET.", "View on GitHub →"],
+    pond: ["jorgedevs-pond-monitor.webp", "Mobile · .NET MAUI · Bluetooth LE", "Pond Monitor",
+      "Companion app for a smart pond aerator over Bluetooth LE: live conditions, scheduling and commissioning.", "See it on jorgedevs.com →"],
+    meadow: ["wilderness-labs-meadow-desktop-samples.webp", "IoT · Meadow · WPF · .NET MAUI · Azure", "Meadow Samples",
+      "200+ .NET hardware projects for Wilderness Labs Meadow: HMI screens, Azure telemetry, BLE and Wi-Fi.", "View on GitHub →"],
+    yoshipi: ["yoshimaker-yoshipi-samples.webp", "IoT · Raspberry Pi · .NET", "YoshiPi Samples",
+      "Interactive samples for the Yoshimaker YoshiPi, a sensor-packed Raspberry Pi board with a touchscreen.", "View on GitHub →"],
+  };
+  const p = projects[new URLSearchParams(location.search).get("id")];
+  document.getElementById("img").src = "src/" + p[0];
+  [["k", 1], ["t", 2], ["d", 3], ["l", 4]].forEach(([id, i]) => document.getElementById(id).textContent = p[i]);
+</script>
+</body>
+</html>

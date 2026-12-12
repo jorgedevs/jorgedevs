@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="theme.css">
+<style>
+  /* Link button, styled like the site's .btn: ?label=LinkedIn&kind=ghost|primary */
+  html, body { height: 100%; }
+  body { display: flex; }
+  .btn {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+    border-radius: 12px; font-weight: 600; font-size: 17px;
+    border: 1.5px solid #2a3550; background: var(--bg); color: var(--text);
+  }
+  .btn.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+</style>
+</head>
+<body>
+  <div class="btn" id="b"></div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const b = document.getElementById("b");
+  b.textContent = q.get("label");
+  if (q.get("kind") === "primary") b.classList.add("primary");
+</script>
+</body>
+</html>
