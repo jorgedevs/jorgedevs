@@ -9,9 +9,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.png">
     <img src="assets/section-work-light.png" width="100%" alt="Portfolio: Things I've designed and built. Cross-platform apps, connected devices and developer samples, all built with .NET.">
   </picture>
-</p>
-
-<p>
+  <br>
   <a href="https://github.com/adrianstevens/JamBox"><img src="assets/project-jambox.png" width="49%" alt="JamBox, desktop app built with Avalonia: a smart music player for your self-hosted Jellyfin server, on Windows, macOS and Linux."></a>
   <a href="https://github.com/jorgedevs/MyStop"><img src="assets/project-mystop.png" width="49%" alt="MyStop, mobile app built with .NET MAUI: real-time arrivals at any Vancouver bus stop."></a>
 </p>
@@ -29,9 +27,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/section-apps-dark.png">
     <img src="assets/section-apps-light.png" width="100%" alt="Coming soon: Launching on Google Play">
   </picture>
-</p>
-
-<p>
+  <br>
   <img src="assets/apps-coming-soon.png" width="100%" alt="Designed and built end to end: HomeLife, an Android family sick log, and the Hourcast, Circles, Capsule and SkyTurn Wear OS watch faces. All coming soon.">
 </p>
 
@@ -40,9 +36,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.png">
     <img src="assets/section-stack-light.png" width="100%" alt="Skill set: What I build with">
   </picture>
-</p>
-
-<p>
+  <br>
   <img src="assets/stack.png" width="100%" alt="Languages: C#, XAML, TypeScript, JavaScript, HTML, CSS. UI frameworks: .NET MAUI, Avalonia, WPF, Blazor, Xamarin, UWP, React. Backend and data: .NET, ASP.NET Core, SQLite, SQL Server, PostgreSQL. IoT: Meadow, Raspberry Pi, Bluetooth LE, Azure IoT. Tools and DevOps: Visual Studio, VS Code, Rider, Git, GitHub Actions, Jenkins, Azure. Design: Figma, Affinity Photo, MVVM, design systems. Can talk about: developer relations, .NET IoT, AI, music and gaming.">
 </p>
 
