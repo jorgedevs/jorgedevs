@@ -10,16 +10,13 @@
     <img src="assets/section-work-light.png" width="100%" alt="Portfolio: Things I've designed and built. Cross-platform apps, connected devices and developer samples, all built with .NET.">
   </picture>
   <br>
-  <a href="https://github.com/adrianstevens/JamBox"><img src="assets/project-jambox.png" width="49%" alt="JamBox, desktop app built with Avalonia: a smart music player for your self-hosted Jellyfin server, on Windows, macOS and Linux."></a>
-  <a href="https://github.com/jorgedevs/MyStop"><img src="assets/project-mystop.png" width="49%" alt="MyStop, mobile app built with .NET MAUI: real-time arrivals at any Vancouver bus stop."></a>
+  <a href="https://github.com/adrianstevens/JamBox"><img src="assets/project-jambox.png" width="50%" alt="JamBox, desktop app built with Avalonia: a smart music player for your self-hosted Jellyfin server, on Windows, macOS and Linux."></a><a href="https://github.com/jorgedevs/MyStop"><img src="assets/project-mystop.png" width="50%" alt="MyStop, mobile app built with .NET MAUI: real-time arrivals at any Vancouver bus stop."></a>
 </p>
 <p>
-  <a href="https://github.com/jorgedevs/NetFrames"><img src="assets/project-netframes.png" width="49%" alt="NetFrames, built with ASP.NET Core, Blazor and Meadow: connected picture frames that fetch images from a local server."></a>
-  <a href="https://jorgedevs.com/portfolio.html"><img src="assets/project-pond.png" width="49%" alt="Pond Monitor, mobile app built with .NET MAUI and Bluetooth LE: companion app for a smart pond aerator."></a>
+  <a href="https://github.com/jorgedevs/NetFrames"><img src="assets/project-netframes.png" width="50%" alt="NetFrames, built with ASP.NET Core, Blazor and Meadow: connected picture frames that fetch images from a local server."></a><a href="https://jorgedevs.com/portfolio.html"><img src="assets/project-pond.png" width="50%" alt="Pond Monitor, mobile app built with .NET MAUI and Bluetooth LE: companion app for a smart pond aerator."></a>
 </p>
 <p>
-  <a href="https://github.com/WildernessLabs/Meadow.Samples"><img src="assets/project-meadow.png" width="49%" alt="Meadow Samples: 200+ .NET hardware projects for Wilderness Labs Meadow."></a>
-  <a href="https://github.com/jorgedevs/Yoshipi.Samples"><img src="assets/project-yoshipi.png" width="49%" alt="YoshiPi Samples: interactive .NET samples for the Yoshimaker YoshiPi Raspberry Pi board."></a>
+  <a href="https://github.com/WildernessLabs/Meadow.Samples"><img src="assets/project-meadow.png" width="50%" alt="Meadow Samples: 200+ .NET hardware projects for Wilderness Labs Meadow."></a><a href="https://github.com/jorgedevs/Yoshipi.Samples"><img src="assets/project-yoshipi.png" width="50%" alt="YoshiPi Samples: interactive .NET samples for the Yoshimaker YoshiPi Raspberry Pi board."></a>
 </p>
 
 <p>
