@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <link rel="stylesheet" href="theme.css">
 <style>
-  /* Project card, one per project: ?id=jambox */
+  /* Project card, one per project: ?id=jambox&side=left|right&gutter=12
+     Cards sit two per row at exactly 50% width; half the gap between them is a transparent
+     gutter on the inner side, so each row spans the full README width like the other images. */
   .frame { background: var(--surface); padding: 14px; display: flex; flex-direction: column; }
   .media { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; }
   .body { padding: 20px 10px 6px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
@@ -38,7 +40,10 @@
     yoshipi: ["yoshimaker-yoshipi-samples.webp", "IoT · Raspberry Pi · .NET", "YoshiPi Samples",
       "Interactive samples for the Yoshimaker YoshiPi, a sensor-packed Raspberry Pi board with a touchscreen.", "View on GitHub →"],
   };
-  const p = projects[new URLSearchParams(location.search).get("id")];
+  const q = new URLSearchParams(location.search);
+  const p = projects[q.get("id")];
+  const frame = document.querySelector(".frame");
+  frame.style[q.get("side") === "right" ? "left" : "right"] = (q.get("gutter") || 12) + "px";
   document.getElementById("img").src = "src/" + p[0];
   [["k", 1], ["t", 2], ["d", 3], ["l", 4]].forEach(([id, i]) => document.getElementById(id).textContent = p[i]);
 </script>

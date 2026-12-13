@@ -14,6 +14,8 @@ const edge = process.env.EDGE ?? "C:/Program Files (x86)/Microsoft/Edge/Applicat
 // contact card carry it as a transparent band, so all sections are spaced the same on GitHub.
 // The templates receive it as ?gap=.
 const SECTION_GAP = 16;
+// Half the horizontal gap between the two project cards in a row (transparent, on the inner side).
+const CARD_GUTTER = 12;
 const headingHeight = (p) => SECTION_GAP + 20 + 8 + 52 + (p.s ? 8 + 28 : 0) + 10;
 
 const sections = {
@@ -37,8 +39,9 @@ const jobs = [
   ["stack", "stack.html", 1200, 600],
   ["apps-coming-soon", "apps.html", 1200, 310],
   ["contact", `cta.html?gap=${SECTION_GAP}`, 1200, SECTION_GAP + 290],
-  ...["jambox", "mystop", "netframes", "pond", "meadow", "yoshipi"]
-    .map((id) => [`project-${id}`, `project.html?id=${id}`, 600, 540]),
+  // README order: left card first, then right card, three rows.
+  ...["jambox", "mystop", "netframes", "pond", "meadow", "yoshipi"].map((id, i) =>
+    [`project-${id}`, `project.html?${new URLSearchParams({ id, side: i % 2 ? "right" : "left", gutter: CARD_GUTTER })}`, 600, 540]),
   ...Object.entries(sections).flatMap(([name, p]) => ["dark", "light"].map((mode) =>
     [`section-${name}-${mode}`, `section.html?${new URLSearchParams({ ...p, mode, gap: SECTION_GAP })}`, 1200, headingHeight(p)])),
   ...Object.entries(buttons).map(([name, [label, kind, w]]) =>
